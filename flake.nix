@@ -12,7 +12,7 @@
       pkgs = nixpkgs.legacyPackages.${system};
       lib = pkgs.lib;
 
-      version = "0.2026.11.22.1ce6a59";
+      version = "0.2026.11.29.f823b28";
 
       # match Verus release naming conventions
       arch = if system == "x86_64-linux" then "x86-linux"
@@ -23,9 +23,9 @@
       # SRI hash of each release zip, keyed by Verus arch string
       # version + hashes are updated automatically by .github/workflows/update.yml
       hashes = {
-        "x86-linux"   = "sha256-y3E6cSjVg2Yw34KjQWZ1lEPgIHDErPEthzgPerGRzwg=";
-        "arm64-macos" = "sha256-g2uMxH7RmlltTSkzeJ3DWyR6jNmTBTvMvm/Enxh5hLQ=";
-        "x86-macos"   = "sha256-JMDDEmOhqpwP56UQdXdC4icthmYiN/GMCvgj8vOEG20=";
+        "x86-linux"   = "sha256-vorUeAVprdTc8hF1yOEWZMS5VggPdYG78HgX1lKjqmE=";
+        "arm64-macos" = "sha256-hoNYY+agM/2CEMbubRvAzRawlRcjXZ6wyN0YqHF9/tI=";
+        "x86-macos"   = "sha256-O30pkJE0e2cq+DWDYJ9f1v/07EH40r+798YiOfw3dSs=";
       };
 
       programs = [ "verus" "cargo-verus" "rust_verify" ];
